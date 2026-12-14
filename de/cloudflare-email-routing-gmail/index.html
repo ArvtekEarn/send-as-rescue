@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloudflare Email Routing + Gmail: senden als nach 2027</title>
+<meta name="description" content="Du leitest deine Domain mit Cloudflare Email Routing an Gmail weiter? Der Empfang läuft nach Januar 2027 weiter; so antwortest du weiter als deine Domain, auch vom Handy.">
+<link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/cloudflare-email-routing-gmail/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body><main>
+<div class="lang"><a href="../../cloudflare-email-routing-gmail-send-as/">EN</a> · <a href="../../fr/cloudflare-email-routing-gmail/">FR</a> · <b>DE</b></div>
+<p class="small"><a href="../">← Ganzer Leitfaden</a></p>
+<h1>Cloudflare Email Routing + Gmail: als eigene Domain antworten nach Januar 2027</h1>
+<p>Cloudflare Email Routing <em>empfängt</em> nur: es leitet <code>du@deinedomain</code> an Gmail weiter, und das bleibt. Das Antworten lief über Gmails „Senden als“ mit einem externen SMTP-Server (oft SMTP2GO, Brevo oder Gmails eigener SMTP mit App-Passwort), und genau das entfernt Gmail im Januar 2027.</p>
+<p>Lass das Cloudflare-Routing, wie es ist (MX-Einträge unverändert). Trage die DKIM-Einträge eines Versanddienstes im Cloudflare-DNS ein („DNS only“) und führe SPF bei Bedarf zu einem Eintrag zusammen, z. B. <code>v=spf1 include:_spf.mx.cloudflare.net include:SEINER ~all</code>. Dann verschickt ein Skript in deinem Google-Konto deine Gmail-Antworten über diesen Dienst, am Computer oder in der Gmail-App.</p>
+<p><a class="btn cta" href="../#get-the-script">Skript holen: 19 € einmalig</a> <a href="../#how">Den ganzen Leitfaden lesen</a></p>
+<h2>Verwandte Fragen</h2>
+<ul>
+<li><a href="../senden-als-wird-eingestellt/">Gmail stellt „Senden als“ im Januar 2027 ein: was tun?</a></li>
+<li><a href="../senden-als-alternative/">Alternativen zu Gmail „Senden als“ ab Januar 2027</a></li>
+<li><a href="../gmail-eigene-domain/">Mit eigener Domain aus dem kostenlosen Gmail senden, ohne Workspace</a></li>
+<li><a href="../gmail-app-senden-als/">In der Gmail-App auf Android und iPhone als eigene Domain antworten</a></li>
+<li><a href="../improvmx-senden-als-gmail/">ImprovMX und Gmail „Senden als“ nach Januar 2027</a></li>
+<li><a href="../gmailify-pop-alternative/">Gmailify und POP enden im Januar 2027: was stattdessen?</a></li>
+</ul>
+<footer>Unabhängiger Leitfaden, nicht verbunden mit Google oder den genannten Diensten. Gmail ist eine Marke von Google LLC. Fakten geprüft am 14.12.2026. <a href="../datenschutz/">Datenschutz</a></footer>
+</main></body></html>

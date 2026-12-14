@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloudflare Email Routing + Gmail: send as after 2027</title>
+<meta name="description" content="Using Cloudflare Email Routing to forward your domain to Gmail? Receiving keeps working after January 2027; here is how to keep replying as your domain, phone included.">
+<link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/cloudflare-email-routing-gmail/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body><main>
+<div class="lang"><b>EN</b> · <a href="../fr/cloudflare-email-routing-gmail/">FR</a> · <a href="../de/cloudflare-email-routing-gmail/">DE</a></div>
+<p class="small"><a href="../">← Full guide</a></p>
+<h1>Cloudflare Email Routing + Gmail: replying as your domain after January 2027</h1>
+<p>Cloudflare Email Routing only <em>receives</em>: it forwards <code>you@yourdomain</code> to Gmail, and that keeps working. The reply side was Gmail's "Send mail as" through an outside SMTP server (often SMTP2GO, Brevo or Gmail's own SMTP with an app password), and that is what Gmail removes in January 2027.</p>
+<p>Keep your Cloudflare routing as it is (MX records untouched). Add a sending service's DKIM records in Cloudflare DNS (set them to "DNS only"), and merge SPF into one record if needed, e.g. <code>v=spf1 include:_spf.mx.cloudflare.net include:THEIRS ~all</code>. Then a script in your Google account sends your Gmail replies through that service, from the computer or the Gmail app.</p>
+<p><a class="btn cta" href="../#get-the-script">Get the script: €19 once</a> <a href="../#how">Read the full guide</a></p>
+<h2>Related questions</h2>
+<ul>
+<li><a href="../gmail-send-mail-as-ending/">Gmail &quot;Send mail as&quot; ends in January 2027: what to do</a></li>
+<li><a href="../gmail-send-as-alternative/">Alternatives to Gmail &quot;Send as&quot; after January 2027</a></li>
+<li><a href="../gmail-send-as-custom-domain/">Send as your custom domain from free Gmail, without Workspace</a></li>
+<li><a href="../gmail-app-send-as/">Replying as your domain from the Gmail app on Android and iPhone</a></li>
+<li><a href="../improvmx-send-as-gmail/">ImprovMX and Gmail &quot;Send as&quot; after January 2027</a></li>
+<li><a href="../gmailify-pop-alternative/">Gmailify and POP end in January 2027: what to use instead</a></li>
+</ul>
+<footer>Independent guide, not affiliated with Google or the services named. Gmail is a trademark of Google LLC. Facts checked 14 Dec 2026. <a href="../privacy/">Privacy</a></footer>
+</main></body></html>

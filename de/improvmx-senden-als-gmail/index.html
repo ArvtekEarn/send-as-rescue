@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ImprovMX + Gmail „Senden als“ nach Januar 2027: was nun?</title>
+<meta name="description" content="Die ImprovMX-Weiterleitung an Gmail läuft nach Januar 2027 weiter, aber Gmail streicht „Senden als“ über ImprovMX-SMTP. So antwortest du weiter als deine Domain.">
+<link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/de/improvmx-senden-als-gmail/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/improvmx-send-as-gmail/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/improvmx-envoyer-en-tant-que-gmail/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/improvmx-senden-als-gmail/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/improvmx-send-as-gmail/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body><main>
+<div class="lang"><a href="../../improvmx-send-as-gmail/">EN</a> · <a href="../../fr/improvmx-envoyer-en-tant-que-gmail/">FR</a> · <b>DE</b></div>
+<p class="small"><a href="../">← Ganzer Leitfaden</a></p>
+<h1>ImprovMX und Gmail „Senden als“ nach Januar 2027</h1>
+<p>ImprovMX leitet <code>du@deinedomain</code> an Gmail weiter, und das bleibt: Googles Seite (<a href="https://support.google.com/mail/answer/17101213">support.google.com/mail/answer/17101213</a>, Englisch) beendet „Senden als“ für fremde Adressen, nicht die Weiterleitung. Was wegfällt, ist die Antwortseite, die die meisten ImprovMX-Nutzer eingerichtet haben: Gmails „E-Mails senden als“ mit dem SMTP-Server von ImprovMX.</p>
+<ul><li><b>ImprovMX-SMTP selbst bleibt.</b> Laut Preisseite (14.12.2026) gibt es SMTP in den bezahlten Tarifen: Light 50 $/Jahr (750 Mails/Monat), Premium 9 $/Monat (12.000/Monat). Was endet, ist die Nutzung aus Gmail heraus.</li>
+<li><b>Ein Mailprogramm</b> (Thunderbird, Apple Mail) kann weiter über ImprovMX-SMTP senden, aber deine Post kommt in Gmail an: lesen an einem Ort, antworten am anderen.</li>
+<li><b>Die Gmail-App</b> kann nur Konten mit echtem Postfach (IMAP) hinzufügen; ein Weiterleitungsdienst hat keins.</li>
+<li><b>Google Workspace</b> (6,80 €/Nutzer/Monat) oder ein anderer Postfach-Anbieter: die Adresse zieht um.</li>
+<li><b>Ein Skript im eigenen Google-Konto:</b> ImprovMX bleibt für den Empfang, du verifizierst deine Domain einmal bei einem Versanddienst mit Gratis-Tarif (Resend, SMTP2GO, Postmark, Brevo) und versiehst eine Gmail-Unterhaltung mit einem Label, damit dein Antwortentwurf von deiner Adresse rausgeht, am Computer oder in der Gmail-App. Es nutzt die API dieser Dienste, nicht ImprovMX-SMTP: wer ImprovMX nur für SMTP bezahlt hat, kann zurück in den Gratis-Tarif.</li></ul>
+<p><a class="btn cta" href="../#get-the-script">Skript holen: 19 € einmalig</a> <a href="../#how">Den ganzen Leitfaden lesen</a></p>
+<h2>Verwandte Fragen</h2>
+<ul>
+<li><a href="../senden-als-wird-eingestellt/">Gmail stellt „Senden als“ im Januar 2027 ein: was tun?</a></li>
+<li><a href="../senden-als-alternative/">Alternativen zu Gmail „Senden als“ ab Januar 2027</a></li>
+<li><a href="../gmail-eigene-domain/">Mit eigener Domain aus dem kostenlosen Gmail senden, ohne Workspace</a></li>
+<li><a href="../cloudflare-email-routing-gmail/">Cloudflare Email Routing + Gmail: als eigene Domain antworten nach Januar 2027</a></li>
+<li><a href="../gmail-app-senden-als/">In der Gmail-App auf Android und iPhone als eigene Domain antworten</a></li>
+<li><a href="../gmailify-pop-alternative/">Gmailify und POP enden im Januar 2027: was stattdessen?</a></li>
+</ul>
+<footer>Unabhängiger Leitfaden, nicht verbunden mit Google oder den genannten Diensten. Gmail ist eine Marke von Google LLC. Fakten geprüft am 14.12.2026. <a href="../datenschutz/">Datenschutz</a></footer>
+</main></body></html>
