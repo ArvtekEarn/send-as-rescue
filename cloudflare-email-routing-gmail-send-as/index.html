@@ -18,7 +18,7 @@
 <h1>Cloudflare Email Routing + Gmail: replying as your domain after January 2027</h1>
 <p>Cloudflare Email Routing only <em>receives</em>: it forwards <code>you@yourdomain</code> to Gmail, and that keeps working. The reply side was Gmail's "Send mail as" through an outside SMTP server (often SMTP2GO, Brevo or Gmail's own SMTP with an app password), and that is what Gmail removes in January 2027.</p>
 <p>Keep your Cloudflare routing as it is (MX records untouched). Add a sending service's DKIM records in Cloudflare DNS (set them to "DNS only"), and merge SPF into one record if needed, e.g. <code>v=spf1 include:_spf.mx.cloudflare.net include:THEIRS ~all</code>. Then a script in your Google account sends your Gmail replies through that service, from the computer or the Gmail app.</p>
-<p><a class="btn cta" href="../#get-the-script">Get the script: €19 once</a> <a href="../#how">Read the full guide</a></p>
+<p><a class="btn cta" href="https://arvtek.gumroad.com/l/sendas">Get the script: €19 once</a> <a href="../#how">Read the full guide</a></p>
 <h2>Related questions</h2>
 <ul>
 <li><a href="../gmail-send-mail-as-ending/">Gmail &quot;Send mail as&quot; ends in January 2027: what to do</a></li>

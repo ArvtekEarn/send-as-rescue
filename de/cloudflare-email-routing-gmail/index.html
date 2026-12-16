@@ -18,7 +18,7 @@
 <h1>Cloudflare Email Routing + Gmail: als eigene Domain antworten nach Januar 2027</h1>
 <p>Cloudflare Email Routing <em>empfängt</em> nur: es leitet <code>du@deinedomain</code> an Gmail weiter, und das bleibt. Das Antworten lief über Gmails „Senden als“ mit einem externen SMTP-Server (oft SMTP2GO, Brevo oder Gmails eigener SMTP mit App-Passwort), und genau das entfernt Gmail im Januar 2027.</p>
 <p>Lass das Cloudflare-Routing, wie es ist (MX-Einträge unverändert). Trage die DKIM-Einträge eines Versanddienstes im Cloudflare-DNS ein („DNS only“) und führe SPF bei Bedarf zu einem Eintrag zusammen, z. B. <code>v=spf1 include:_spf.mx.cloudflare.net include:SEINER ~all</code>. Dann verschickt ein Skript in deinem Google-Konto deine Gmail-Antworten über diesen Dienst, am Computer oder in der Gmail-App.</p>
-<p><a class="btn cta" href="../#get-the-script">Skript holen: 19 € einmalig</a> <a href="../#how">Den ganzen Leitfaden lesen</a></p>
+<p><a class="btn cta" href="https://arvtek.gumroad.com/l/sendas">Skript holen: 19 € einmalig</a> <a href="../#how">Den ganzen Leitfaden lesen</a></p>
 <h2>Verwandte Fragen</h2>
 <ul>
 <li><a href="../senden-als-wird-eingestellt/">Gmail stellt „Senden als“ im Januar 2027 ein: was tun?</a></li>

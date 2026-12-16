@@ -18,7 +18,7 @@
 <h1>Cloudflare Email Routing + Gmail : répondre avec votre domaine après janvier 2027</h1>
 <p>Cloudflare Email Routing ne fait que <em>recevoir</em> : il transfère <code>vous@votredomaine</code> vers Gmail, et cela continue. L'envoi passait par « Envoyer des e-mails en tant que » via un serveur SMTP externe (souvent SMTP2GO, Brevo, ou le SMTP de Gmail avec un mot de passe d'application) : c'est cela que Gmail supprime en janvier 2027.</p>
 <p>Gardez votre routage Cloudflare tel quel (enregistrements MX inchangés). Ajoutez les enregistrements DKIM d'un service d'envoi dans le DNS Cloudflare (en « DNS only »), et fusionnez le SPF en un seul enregistrement si besoin, par ex. <code>v=spf1 include:_spf.mx.cloudflare.net include:LE_SIEN ~all</code>. Un script dans votre compte Google envoie ensuite vos réponses Gmail par ce service, depuis l'ordinateur ou l'app Gmail.</p>
-<p><a class="btn cta" href="../#get-the-script">Obtenir le script : 19 € une fois</a> <a href="../#how">Lire le guide complet</a></p>
+<p><a class="btn cta" href="https://arvtek.gumroad.com/l/sendas">Obtenir le script : 19 € une fois</a> <a href="../#how">Lire le guide complet</a></p>
 <h2>Questions liées</h2>
 <ul>
 <li><a href="../envoyer-en-tant-que-supprime/">Gmail supprime « Envoyer des e-mails en tant que » en janvier 2027 : que faire</a></li>
