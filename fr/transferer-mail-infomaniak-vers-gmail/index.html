@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transférer ses mails Infomaniak vers Gmail (fin POP janv. 2027)</title>
+<meta name="description" content="Comment transférer le courrier Infomaniak vers votre adresse Gmail, pas à pas, pour qu'il arrive encore après la fin de la relève POP et de Gmailify (janvier 2027).">
+<link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-infomaniak-vers-gmail/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-infomaniak-email-to-gmail/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-infomaniak-vers-gmail/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/infomaniak-mail-an-gmail-weiterleiten/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/forward-infomaniak-email-to-gmail/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body><main>
+<div class="box warn" id="update-2026-12-16"><b>Correction du 16 déc. 2026 : « Envoyer en tant que » reste.</b> Jusque-là, ce site annonçait la fin de « Envoyer des e-mails en tant que » pour les adresses externes en janvier 2027, et vendait un script pour le remplacer. Google est revenu sur sa décision (<a href="https://support.google.com/mail/answer/17101213?hl=fr">page de Google</a>) : « Envoyer en tant que » pour les adresses non Gmail, domaines personnalisés compris, continue de fonctionner. Le script n'est plus vendu. Ce qui s'arrête toujours en janvier 2027, c'est Gmailify et la relève POP d'autres comptes : ce guide en parle, et la solution est gratuite.</div>
+<div class="lang"><a href="../../forward-infomaniak-email-to-gmail/">EN</a> · <b>FR</b> · <a href="../../de/infomaniak-mail-an-gmail-weiterleiten/">DE</a></div>
+<p class="small"><a href="../">← Accueil du guide</a></p>
+<h1>Transférer vos e-mails Infomaniak vers Gmail</h1>
+<p>Infomaniak appelle le transfert une « redirection ». Elle se règle dans le Manager ou dans l'app Infomaniak Mail. <span class="small">(noms de menus tels que dans l'aide en anglais de l'hébergeur ; votre interface peut les afficher en français)</span></p>
+<h2 id="steps">Étapes</h2>
+<ol>
+<li>Dans le Manager, ouvrez <b>Mail Service</b> et cliquez sur votre service.</li>
+<li>Cliquez sur l'adresse e-mail.</li>
+<li>Menu <b>Forwarding</b> → <b>Add a redirection</b> (ressaisissez votre mot de passe si demandé).</li>
+<li>Saisissez votre adresse Gmail → <b>Confirm</b>. Laissez l'option de copie activée pour garder une copie.</li>
+</ol>
+<p><b>Garder une copie chez l'hébergeur :</b> oui, avec l'interrupteur ; désactivé, le message est déplacé au lieu d'être copié.</p>
+<h2 id="notes">Bon à savoir</h2>
+<ul>
+<li>Indisponible sur les adresses gratuites my kSuite (ik.me, etik.com, ikmail.com).</li>
+<li>Dans l'app Infomaniak Mail : Paramètres → votre adresse → Redirections → Add a redirection.</li>
+<li>Le spam n'est pas transféré vers des adresses hors Infomaniak.</li>
+<li>Dans une organisation partagée, un administrateur peut retirer le droit de gérer les redirections.</li>
+</ul>
+<p class="small">Source : <a href="https://www.infomaniak.com/en/support/faq/2614/redirect-an-existing-email-address-to-one-or-more-other-addresses">www.infomaniak.com</a> (vérifié le 17 déc. 2026).</p>
+<h2 id="after">Ensuite, dans Gmail</h2>
+<ol><li>Envoyez un e-mail de test à votre adresse depuis un autre compte et vérifiez qu'il arrive dans Gmail (regardez dans Spam les premiers jours ; s'il y est, cliquez « Non spam »).</li>
+<li>Quand cela marche, supprimez le compte POP dans Gmail : Paramètres (roue dentée) → Voir tous les paramètres → Comptes et importation → « Consulter d'autres comptes » → supprimer. Sinon chaque message arrive deux fois jusqu'en janvier. Les messages déjà relevés restent dans Gmail.</li>
+<li>Répondre avec votre adresse : rien à changer, « Envoyer des e-mails en tant que » reste (même onglet).</li></ol>
+<p class="small">Autres hébergeurs : <a href="../transferer-mail-ovh-vers-gmail/">OVHcloud</a> · <a href="../transferer-mail-gandi-vers-gmail/">Gandi</a> · <a href="../transferer-mail-combell-vers-gmail/">Combell</a> · <a href="../transferer-mail-one-com-vers-gmail/">one.com</a> · <a href="../transferer-mail-ionos-vers-gmail/">IONOS</a> · <a href="../transferer-mail-outlook-vers-gmail/">Outlook.com / Hotmail</a> · <a href="../transferer-mail-yahoo-vers-gmail/">Yahoo Mail</a></p>
+<footer>Guide gratuit et indépendant, sans lien avec Google ni les hébergeurs cités. Gmail est une marque de Google LLC. <a href="../confidentialite/">Confidentialité</a></footer>
+</main></body></html>

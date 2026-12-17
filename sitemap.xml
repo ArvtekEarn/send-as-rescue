@@ -1,123 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://arvtekearn.github.io/send-as-rescue/</loc><lastmod>2026-12-14</lastmod>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/</loc><lastmod>2026-12-17</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/gmail-send-mail-as-ending/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-mail-as-ending/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/envoyer-en-tant-que-supprime/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/senden-als-wird-eingestellt/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-ovh-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ovh-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ovh-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ovh-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/gmail-send-as-alternative/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-as-alternative/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-envoyer-en-tant-que/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/senden-als-alternative/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-gandi-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-gandi-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-gandi-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gandi-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/gmail-send-as-custom-domain/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-as-custom-domain/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/gmail-adresse-personnalisee-domaine/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmail-eigene-domain/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-infomaniak-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-infomaniak-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-infomaniak-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/infomaniak-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/cloudflare-email-routing-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-combell-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/combell-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/gmail-app-send-as/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-app-send-as/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/app-gmail-envoyer-en-tant-que/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmail-app-senden-als/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-one-com-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-one-com-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-one-com-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/one-com-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/improvmx-send-as-gmail/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/improvmx-send-as-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/improvmx-envoyer-en-tant-que-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/improvmx-senden-als-gmail/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-ionos-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ionos-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ionos-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ionos-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/gmailify-pop-alternative/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmailify-pop-alternative/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-gmailify-pop/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmailify-pop-alternative/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-outlook-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-outlook-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-outlook-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/outlook-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/</loc><lastmod>2026-12-14</lastmod>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/forward-yahoo-email-to-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-yahoo-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-yahoo-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/yahoo-mail-an-gmail-weiterleiten/"/>
+</url>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/</loc><lastmod>2026-12-17</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/envoyer-en-tant-que-supprime/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-mail-as-ending/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/envoyer-en-tant-que-supprime/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/senden-als-wird-eingestellt/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ovh-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ovh-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ovh-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ovh-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/alternative-envoyer-en-tant-que/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-as-alternative/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-envoyer-en-tant-que/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/senden-als-alternative/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-gandi-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-gandi-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-gandi-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gandi-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/gmail-adresse-personnalisee-domaine/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-as-custom-domain/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/gmail-adresse-personnalisee-domaine/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmail-eigene-domain/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-infomaniak-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-infomaniak-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-infomaniak-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/infomaniak-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/cloudflare-email-routing-gmail/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/cloudflare-email-routing-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-combell-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-combell-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/combell-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/app-gmail-envoyer-en-tant-que/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-app-send-as/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/app-gmail-envoyer-en-tant-que/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmail-app-senden-als/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-one-com-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-one-com-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-one-com-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/one-com-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/improvmx-envoyer-en-tant-que-gmail/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/improvmx-send-as-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/improvmx-envoyer-en-tant-que-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/improvmx-senden-als-gmail/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ionos-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ionos-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ionos-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ionos-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/alternative-gmailify-pop/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmailify-pop-alternative/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-gmailify-pop/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmailify-pop-alternative/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-outlook-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-outlook-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-outlook-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/outlook-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/</loc><lastmod>2026-12-14</lastmod>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-yahoo-vers-gmail/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-yahoo-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-yahoo-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/yahoo-mail-an-gmail-weiterleiten/"/>
+</url>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/</loc><lastmod>2026-12-17</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/senden-als-wird-eingestellt/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-mail-as-ending/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/envoyer-en-tant-que-supprime/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/senden-als-wird-eingestellt/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/ovh-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ovh-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ovh-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ovh-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/senden-als-alternative/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-as-alternative/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-envoyer-en-tant-que/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/senden-als-alternative/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/gandi-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-gandi-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-gandi-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gandi-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/gmail-eigene-domain/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-send-as-custom-domain/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/gmail-adresse-personnalisee-domaine/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmail-eigene-domain/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/infomaniak-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-infomaniak-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-infomaniak-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/infomaniak-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/cloudflare-email-routing-gmail-send-as/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/cloudflare-email-routing-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/cloudflare-email-routing-gmail/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/combell-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-combell-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/combell-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/gmail-app-senden-als/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmail-app-send-as/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/app-gmail-envoyer-en-tant-que/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmail-app-senden-als/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/one-com-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-one-com-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-one-com-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/one-com-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/improvmx-senden-als-gmail/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/improvmx-send-as-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/improvmx-envoyer-en-tant-que-gmail/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/improvmx-senden-als-gmail/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/ionos-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ionos-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ionos-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ionos-mail-an-gmail-weiterleiten/"/>
 </url>
-<url><loc>https://arvtekearn.github.io/send-as-rescue/de/gmailify-pop-alternative/</loc><lastmod>2026-12-14</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/gmailify-pop-alternative/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-gmailify-pop/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/gmailify-pop-alternative/"/>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/outlook-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-outlook-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-outlook-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/outlook-mail-an-gmail-weiterleiten/"/>
+</url>
+<url><loc>https://arvtekearn.github.io/send-as-rescue/de/yahoo-mail-an-gmail-weiterleiten/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-yahoo-email-to-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-yahoo-vers-gmail/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/yahoo-mail-an-gmail-weiterleiten/"/>
 </url>
 </urlset>

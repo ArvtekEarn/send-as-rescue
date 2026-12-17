@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transférer ses mails OVHcloud vers Gmail (fin POP janv. 2027)</title>
+<meta name="description" content="Comment transférer le courrier OVHcloud vers votre adresse Gmail, pas à pas, pour qu'il arrive encore après la fin de la relève POP et de Gmailify (janvier 2027).">
+<link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ovh-vers-gmail/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-ovh-email-to-gmail/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-ovh-vers-gmail/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/ovh-mail-an-gmail-weiterleiten/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/forward-ovh-email-to-gmail/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body><main>
+<div class="box warn" id="update-2026-12-16"><b>Correction du 16 déc. 2026 : « Envoyer en tant que » reste.</b> Jusque-là, ce site annonçait la fin de « Envoyer des e-mails en tant que » pour les adresses externes en janvier 2027, et vendait un script pour le remplacer. Google est revenu sur sa décision (<a href="https://support.google.com/mail/answer/17101213?hl=fr">page de Google</a>) : « Envoyer en tant que » pour les adresses non Gmail, domaines personnalisés compris, continue de fonctionner. Le script n'est plus vendu. Ce qui s'arrête toujours en janvier 2027, c'est Gmailify et la relève POP d'autres comptes : ce guide en parle, et la solution est gratuite.</div>
+<div class="lang"><a href="../../forward-ovh-email-to-gmail/">EN</a> · <b>FR</b> · <a href="../../de/ovh-mail-an-gmail-weiterleiten/">DE</a></div>
+<p class="small"><a href="../">← Accueil du guide</a></p>
+<h1>Transférer vos e-mails OVHcloud vers Gmail</h1>
+<p>Pour une boîte MX Plan d'OVHcloud, le transfert est une « redirection » créée dans l'espace client OVHcloud. <span class="small">(noms de menus tels que dans l'aide en anglais de l'hébergeur ; votre interface peut les afficher en français)</span></p>
+<h2 id="steps">Étapes</h2>
+<ol>
+<li>Dans l'espace client OVHcloud : <b>Web Cloud</b> → <b>Emails</b> → <b>MX Plan</b>, puis choisissez votre service.</li>
+<li>Sélectionnez votre domaine.</li>
+<li>Onglet <b>Redirections</b> → <b>Create a redirection</b>.</li>
+<li>De : votre adresse. Vers : votre adresse Gmail. Cochez <b>Keep a local copy</b> pour garder une copie → <b>Create</b>.</li>
+</ol>
+<p><b>Garder une copie chez l'hébergeur :</b> oui, la case « Keep a local copy ».</p>
+<h2 id="notes">Bon à savoir</h2>
+<ul>
+<li>Le spam est transféré aussi. OVHcloud propose sinon un filtre dans le webmail qui ignore les messages marqués [SPAM].</li>
+<li>Email Pro et Exchange : OVHcloud documente plutôt le transfert depuis Outlook Web App (roue dentée → Options → Automatic processing → Inbox and storage rules → + → Forward, redirect or send → Redirect the message to).</li>
+<li>Une redirection ne se modifie pas : supprimez-la et recréez-la.</li>
+</ul>
+<p class="small">Source : <a href="https://docs.ovhcloud.com/en/guides/web-cloud/email-and-collaborative-solutions/common-email-features/feature-redirections">docs.ovhcloud.com</a> (vérifié le 17 déc. 2026).</p>
+<h2 id="after">Ensuite, dans Gmail</h2>
+<ol><li>Envoyez un e-mail de test à votre adresse depuis un autre compte et vérifiez qu'il arrive dans Gmail (regardez dans Spam les premiers jours ; s'il y est, cliquez « Non spam »).</li>
+<li>Quand cela marche, supprimez le compte POP dans Gmail : Paramètres (roue dentée) → Voir tous les paramètres → Comptes et importation → « Consulter d'autres comptes » → supprimer. Sinon chaque message arrive deux fois jusqu'en janvier. Les messages déjà relevés restent dans Gmail.</li>
+<li>Répondre avec votre adresse : rien à changer, « Envoyer des e-mails en tant que » reste (même onglet).</li></ol>
+<p class="small">Autres hébergeurs : <a href="../transferer-mail-gandi-vers-gmail/">Gandi</a> · <a href="../transferer-mail-infomaniak-vers-gmail/">Infomaniak</a> · <a href="../transferer-mail-combell-vers-gmail/">Combell</a> · <a href="../transferer-mail-one-com-vers-gmail/">one.com</a> · <a href="../transferer-mail-ionos-vers-gmail/">IONOS</a> · <a href="../transferer-mail-outlook-vers-gmail/">Outlook.com / Hotmail</a> · <a href="../transferer-mail-yahoo-vers-gmail/">Yahoo Mail</a></p>
+<footer>Guide gratuit et indépendant, sans lien avec Google ni les hébergeurs cités. Gmail est une marque de Google LLC. <a href="../confidentialite/">Confidentialité</a></footer>
+</main></body></html>

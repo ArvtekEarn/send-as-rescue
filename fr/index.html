@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gmail « Envoyer en tant que » après janvier 2027 : le guide complet</title>
-<meta name="description" content="Gmail supprime « Envoyer en tant que » pour les adresses externes en janvier 2027. Options comparées, et configuration d'un service d'envoi gratuit, app comprise.">
+<title>Gmailify et POP s'arrêtent en janvier 2027 : transférez vers Gmail</title>
+<meta name="description" content="Gmail arrête Gmailify et la relève POP d'autres comptes en janvier 2027. Solution gratuite : transférer vers Gmail. OVHcloud, Gandi, Infomaniak, Combell…">
 <link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/fr/">
 <link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/">
 <link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/">
@@ -13,150 +13,30 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body><main>
-<div class="box warn" id="update-2026-12-16"><b>Mise à jour du 16 déc. 2026 : Google a changé d'avis.</b> « Envoyer en tant que » pour les adresses non Gmail, domaines personnalisés et serveur SMTP externe compris, <b>reste disponible</b> (<a href="https://support.google.com/mail/answer/17101213?hl=en">page de Google</a>). Si vous envoyez déjà avec votre domaine depuis Gmail, vous n'avez rien à changer ni à acheter. Seuls Gmailify et la récupération POP sur le web s'arrêtent toujours en janvier 2027 : <a href="https://arvtekearn.github.io/send-as-rescue/fr/alternative-gmailify-pop/">que faire pour ceux-là</a> (gratuit : transférer le courrier vers Gmail). Le reste de cette page date d'avant ce revirement.</div>
+<div class="box warn" id="update-2026-12-16"><b>Correction du 16 déc. 2026 : « Envoyer en tant que » reste.</b> Jusque-là, ce site annonçait la fin de « Envoyer des e-mails en tant que » pour les adresses externes en janvier 2027, et vendait un script pour le remplacer. Google est revenu sur sa décision (<a href="https://support.google.com/mail/answer/17101213?hl=fr">page de Google</a>) : « Envoyer en tant que » pour les adresses non Gmail, domaines personnalisés compris, continue de fonctionner. Le script n'est plus vendu. Ce qui s'arrête toujours en janvier 2027, c'est Gmailify et la relève POP d'autres comptes : ce guide en parle, et la solution est gratuite.</div>
 <div class="lang"><a href="../">EN</a> · <b>FR</b> · <a href="../de/">DE</a></div>
-<h1>Continuer à répondre depuis <code>vous@votredomaine</code> dans l'app Gmail après janvier 2027</h1>
-<p class="lead">Gmail supprime « Envoyer des e-mails en tant que » pour les adresses qu'il n'héberge pas. Si le courrier
-de votre domaine est transféré vers Gmail (Cloudflare Email Routing, ImprovMX, votre registrar…) et que vous répondez
-depuis Gmail, l'envoi ne fonctionnera plus, sur l'ordinateur <em>et</em> sur le téléphone. Cette page liste ce qui marche
-encore, ce que coûte chaque option, et comment configurer un service d'envoi gratuit pour votre domaine.</p>
-
-<div class="box"><b>En bref.</b> La réception continue (le transfert n'est pas concerné). Pour répondre avec votre domaine,
-il faut soit une boîte qui héberge votre domaine, soit une extension de navigateur (ordinateur seulement), soit un script
-qui envoie vos brouillons Gmail via un service d'envoi. Seuls le changement de boîte et le script (il tourne dans votre compte Google, pas sur l'appareil) peuvent
-fonctionner depuis l'app Gmail sur téléphone.</div>
-<p><!--cta--><a class="btn cta" href="https://arvtek.gumroad.com/l/sendas">Obtenir le script (19 €)</a><!--/cta--> <a href="#how">ou voir d'abord comment il marche</a></p>
-
-<h2>Ce que Google a annoncé</h2>
-<p>Page d'aide de Google (<a href="https://support.google.com/mail/answer/17101213">support.google.com/mail/answer/17101213</a>,
-lue le 12 déc. 2026, en anglais) :</p>
-<ul>
-<li>Gmail supprimera complètement « Envoyer en tant que » pour les comptes tiers, Gmailify et POP. Calendrier : janvier 2027 (pas de jour précis).</li>
-<li>Il ne sera plus possible d'envoyer depuis des comptes tiers dans Gmail sur le web ni dans les applications mobiles Gmail.</li>
-<li>Google met aussi en garde contre les outils qui demandent souvent vos identifiants ou des jetons OAuth. Gardez-le en
-tête pour toute option, y compris la nôtre (voir <a href="#securite">ce à quoi le script a accès</a>).</li>
+<h1>Gmailify et la relève POP s'arrêtent en janvier 2027 : transférez votre courrier vers Gmail</h1>
+<p>Selon la page de Google (<a href="https://support.google.com/mail/answer/16604719?hl=fr">support.google.com/mail/answer/16604719</a>), deux fonctions de Gmail disparaissent : <b>Gmailify</b> (Yahoo, Outlook/Hotmail et autres comptes liés à Gmail) et <b>« Consulter d'autres comptes »</b>, qui relève le courrier d'une autre boîte en POP. Les nouveaux utilisateurs n'y ont plus accès depuis la fin du premier trimestre 2026 ; les utilisateurs existants les gardent jusqu'en janvier 2027. « Envoyer en tant que » reste (<a href="https://support.google.com/mail/answer/17101213?hl=fr">Google</a>). Ce que Google conseille : activer le transfert automatique chez votre autre fournisseur.</p>
+<p><b>La solution gratuite :</b> activez le transfert (la « redirection ») dans l'autre boîte, pour que chaque nouveau message soit renvoyé vers votre adresse Gmail. Rien à installer, rien à payer chez la plupart des hébergeurs, et vous continuez à répondre avec votre adresse.</p>
+<h2 id="hosts">Transférer vers Gmail, hébergeur par hébergeur</h2>
+<ul class="hosts">
+<li><a href="transferer-mail-ovh-vers-gmail/">OVHcloud</a>: redirection MX Plan dans l'espace client (copie en option)</li>
+<li><a href="transferer-mail-gandi-vers-gmail/">Gandi</a>: adresse de transfert dans l'onglet Email du domaine</li>
+<li><a href="transferer-mail-infomaniak-vers-gmail/">Infomaniak</a>: redirection dans le Manager ou l'app Infomaniak Mail (copie en option)</li>
+<li><a href="transferer-mail-combell-vers-gmail/">Combell</a>: transfert automatique par boîte dans my.combell.com (pas Exchange)</li>
+<li><a href="transferer-mail-one-com-vers-gmail/">one.com</a>: Forwards dans le Control Panel, à confirmer depuis Gmail</li>
+<li><a href="transferer-mail-ionos-vers-gmail/">IONOS</a>: Forwarding Address sur l'adresse e-mail, active en quelques minutes</li>
+<li><a href="transferer-mail-outlook-vers-gmail/">Outlook.com / Hotmail</a>: Paramètres → Courrier → Transfert (copie en option)</li>
+<li><a href="transferer-mail-yahoo-vers-gmail/">Yahoo Mail</a>: <b>payant uniquement</b> (Yahoo Mail Plus) ; comptes gratuits : l'app Gmail</li>
 </ul>
-
-<h2>Vos options, comparées</h2>
-<p>Prix affichés sur chaque site le 12 déc. 2026. « Téléphone » = répondre avec votre domaine depuis l'app Gmail sur Android ou iPhone.</p>
-<table>
-<tr><th>Option</th><th>Téléphone</th><th>Coût</th><th>La contrepartie</th></tr>
-<tr><td><b>Google Workspace</b> (Business Starter)</td><td class="yes">oui</td><td>6,80 €/utilisateur/mois (promo 3,40 € du 26 déc. 2026 au 26 mars 2027), HTVA</td><td>Un nouveau compte Google pour votre domaine : vous y déménagez votre courrier, et payez par personne.</td></tr>
-<tr><td><b>Un autre hébergeur de boîte avec IMAP</b> (Fastmail, Migadu, mxroute, Zoho payant…)</td><td class="yes">oui</td><td>payant, variable</td><td>Vous quittez Gmail pour cette adresse, ou l'ajoutez comme compte séparé dans l'app Gmail (Google dit que cela continue de marcher).</td></tr>
-<tr><td><a href="https://nkiro33.github.io/sendas-bridge/">SendAs Bridge</a></td><td class="no">non</td><td>gratuit (1 adresse) ; Pro 19 $ une fois</td><td>Edge et Firefox sur ordinateur. Bien si vous ne répondez jamais depuis le téléphone.</td></tr>
-<tr><td><a href="https://mailbridge.app/">MailBridge</a></td><td class="no">non (extension Chrome de bureau)</td><td>dès 14 $/an</td><td>Service hébergé qui relève une boîte que vous avez ailleurs ; envoie via le serveur de cette boîte. A passé l'audit CASA Tier 2 de Google.</td></tr>
-<tr><td>Extensions libres gratuites (Gmail Alias Sender…)</td><td class="no">non</td><td>gratuit</td><td>À compiler et installer vous-même ; ordinateur seulement.</td></tr>
-<tr><td><b>Un script dans votre propre compte Google</b> qui envoie vos brouillons via un service d'envoi (cette page)</td><td class="yes">oui</td><td><!--price--><a href="#get-the-script">19 € une fois</a><!--/price--> + une offre d'envoi gratuite</td><td>Environ 20 minutes d'installation. Un écran Google « application non validée » au premier lancement (c'est votre propre script). Il vérifie chaque minute : la réponse part environ 1 à 2 minutes après le classement.</td></tr>
-</table>
-
-<h2 id="how">Comment marche l'option script</h2>
-<ol>
-<li>Vous écrivez une réponse normale dans Gmail, sur l'ordinateur ou dans l'app, et vous la fermez : Gmail la garde en brouillon.</li>
-<li>Vous classez la conversation sous le libellé <b>Send as domain</b>. Sur le téléphone : balayez la conversation (réglez
-une fois un balayage sur « Déplacer vers » dans les paramètres de Gmail) ou ⋮ → <i>Libellé</i>. Ou tapez une ligne
-<code>#send</code> à la fin du brouillon.</li>
-<li>En général en 1 à 2 minutes (il vérifie chaque minute), un petit script dans <em>votre</em> compte Google envoie le brouillon depuis
-<code>vous@votredomaine</code> via votre service d'envoi, met une copie dans la même conversation comme Envoyé, et supprime le brouillon.</li>
-<li>Plusieurs adresses ? Il répond depuis l'adresse à laquelle on vous a écrit, ou utilisez un sous-libellé comme
-<b>Send as domain/boutique@votredomaine.be</b>.</li>
-</ol>
-<!--status--><!--/status-->
-<p>En option : un panneau « Reply as your domain » dans un message ouvert (module complémentaire Gmail). La documentation de
-Google indique que les modules de lecture de message fonctionnent dans l'app mobile Gmail ; ceux de la fenêtre de rédaction
-sont documentés pour l'ordinateur.</p>
-
-<h2 id="step1">Étape 1 : un service d'envoi gratuit pour votre domaine</h2>
-<p>Les quatre ont une offre gratuite qui suffit pour des réponses personnelles ou de petite entreprise. Vous ajoutez une
-fois quelques enregistrements DNS ; votre transfert actuel (les MX de votre domaine) ne change pas. Les noms de menus
-sont ceux de décembre 2026 ; suivez ce qu'affiche votre tableau de bord.</p>
-<table>
-<tr><th>Service</th><th>Gratuit (12 déc. 2026)</th><th>Bon à savoir</th></tr>
-<tr><td><a href="https://resend.com/pricing">Resend</a></td><td>3 000/mois, 100/jour, 3 domaines</td><td>DNS le plus simple (sur un sous-domaine <code>send.</code>).</td></tr>
-<tr><td><a href="https://www.brevo.com/fr/pricing/">Brevo</a></td><td>300/jour</td><td>L'envoi démarre une fois le compte validé par Brevo. Son API ignore les en-têtes de réponse standard : la réponse peut ouvrir une nouvelle conversation chez le destinataire. Préférez l'un des trois autres.</td></tr>
-<tr><td><a href="https://postmarkapp.com/pricing">Postmark</a></td><td>100/mois, sans expiration</td><td>Excellente délivrabilité ; un nouveau compte n'envoie qu'à son propre domaine jusqu'à validation.</td></tr>
-<tr><td><a href="https://www.smtp2go.com/pricing/">SMTP2GO</a></td><td>1 000/mois, 200/jour</td><td>DNS uniquement en CNAME.</td></tr>
-</table>
-
-<details open><summary>Resend</summary>
-<ol>
-<li>Créez un compte sur resend.com.</li>
-<li><i>Domains → Add domain</i>, tapez votre domaine. Resend affiche les enregistrements : un <code>TXT</code> DKIM sur <code>resend._domainkey</code>, un <code>MX</code> et un <code>TXT</code> SPF sur <code>send</code> (un sous-domaine : vos MX et SPF ne sont pas touchés).</li>
-<li>Ajoutez-les chez votre hébergeur DNS (Cloudflare : <i>DNS → Records → Add record</i>, en « DNS only », nuage gris). Dans Resend, cliquez <i>Verify</i>.</li>
-<li><i>API Keys → Create API key</i>, permission <b>Sending access</b>, limitée à votre domaine. Copiez-la : elle n'est affichée qu'une fois.</li>
-</ol></details>
-
-<details><summary>Brevo</summary>
-<ol>
-<li>Créez un compte sur brevo.com et complétez le profil (nécessaire pour la validation).</li>
-<li><i>Expéditeurs, domaines et IP dédiées → Domaines → Ajouter un domaine</i>. Brevo affiche un TXT <code>brevo-code</code>, deux <code>CNAME</code> DKIM et un TXT DMARC. Ajoutez-les ; cliquez <i>Authentifier</i>.</li>
-<li><i>Expéditeurs → Ajouter un expéditeur</i> avec votre adresse.</li>
-<li><i>SMTP et API → Clés API → Générer une nouvelle clé API</i>.</li>
-</ol></details>
-
-<details><summary>Postmark</summary>
-<ol>
-<li>Créez un compte sur postmarkapp.com ; il crée un premier « Server ».</li>
-<li><i>Sender Signatures → Add Domain or Signature → Domain</i>. Ajoutez le <code>TXT</code> DKIM (sélecteur du type <code>2026…pm._domainkey</code>) et le <code>CNAME</code> Return-Path (<code>pm-bounces</code> → <code>pm.mtasv.net</code>). Vérifiez.</li>
-<li>Demandez la validation du compte (Postmark examine les nouveaux comptes ; avant cela, envoi vers votre propre domaine seulement).</li>
-<li>Votre server → <i>API Tokens</i> → copiez le <b>Server API token</b>.</li>
-</ol></details>
-
-<details><summary>SMTP2GO</summary>
-<ol>
-<li>Créez un compte sur smtp2go.com.</li>
-<li><i>Sending → Verified Senders → Sender Domains → Add sender domain</i>. Ajoutez les <code>CNAME</code> affichés (return path, DKIM, suivi). Vérifiez.</li>
-<li><i>Sending → API Keys → Add API key</i> ; autorisez au moins <b>Emails</b>.</li>
-</ol></details>
-
-<div class="box warn"><b>Conseils DNS.</b>
-<ul>
-<li>Un <b>seul</b> enregistrement SPF par nom. Si un service vous demande un SPF sur le domaine racine et que vous en avez
-déjà un (par exemple <code>v=spf1 include:_spf.mx.cloudflare.net ~all</code> de Cloudflare Email Routing), fusionnez-les :
-<code>v=spf1 include:_spf.mx.cloudflare.net include:LE_LEUR ~all</code>.</li>
-<li>Ajoutez un DMARC si vous n'en avez pas : <code>TXT</code> sur <code>_dmarc</code> avec <code>v=DMARC1; p=none; rua=mailto:vous@votredomaine</code>.</li>
-<li>Test : envoyez-vous un mail via le service puis, dans Gmail, ⋮ → <i>Afficher l'original</i> : SPF, DKIM et DMARC doivent indiquer PASS.</li>
-</ul></div>
-
-<h2>Étape 2 : le script</h2>
-<div class="box">
-<p><b>Send-as Rescue</b> : le script prêt à l'emploi, avec le déclenchement par libellé, la ligne <code>#send</code> en secours,
-la copie dans la même conversation, un e-mail en cas d'échec, et le panneau « Reply as » en option. Vous le copiez dans votre propre compte Google ; rien n'est hébergé chez nous. Testé sur un vrai compte Gmail en décembre 2026 : une réponse
-écrite dans l'app Gmail sur iPhone, libellée, est partie via Resend et s'est rangée dans la même conversation. Pièces jointes,
-plusieurs adresses et catch-all sont prévus et couverts par des tests automatiques, pas encore par un test sur un vrai compte.</p>
-<!--buy--><p><a class="btn cta" id="get-the-script" href="https://arvtek.gumroad.com/l/sendas">Obtenir le script : 19 € une fois</a></p>
-<p class="small">Un seul paiement, sans abonnement. Vous recevez le script, ce guide en liste de contrôle, et les mises à jour jusqu'au prochain changement de Gmail. Remboursé sous 30 jours s'il ne fonctionne pas chez vous.</p>
-<!--/buy-->
-</div>
-
-<h2 id="securite">Ce à quoi le script a accès, et comment le retirer</h2>
-<ul>
-<li>C'est un projet Apps Script <b>dont vous êtes propriétaire</b>, dans votre compte Google. Aucun serveur chez nous ; nous ne voyons jamais vos mails ni vos clés.</li>
-<li>Il demande l'accès complet à Gmail (lire les brouillons, les supprimer une fois envoyés, enregistrer la copie Envoyé),
-le droit d'appeler votre service d'envoi, et de tourner chaque minute. Votre service d'envoi reçoit chaque message sortant, comme avec tout service d'envoi.</li>
-<li>Au premier lancement, Google affiche <i>« Google n'a pas validé cette application »</i> (libellé exact selon la langue
-de votre compte). C'est normal pour un script personnel que personne n'a soumis à validation : cliquez <i>Paramètres avancés</i>,
-puis <i>Accéder à [nom du projet] (non sécurisé)</i>.</li>
-<li>Pour le retirer : <a href="https://myaccount.google.com/linkedapps">myaccount.google.com/linkedapps</a> → le projet →
-<i>Voir les détails</i> → <i>Supprimer l'accès</i> ; puis supprimez le projet sur <a href="https://script.google.com">script.google.com</a>, et la clé API chez votre service d'envoi.</li>
-</ul>
-
-<h2>Questions</h2>
-<details><summary>La réception s'arrête-t-elle aussi ?</summary><p>Non. Le transfert vers Gmail n'est pas concerné. La relève POP et Gmailify, si : si vous relevez une autre boîte en POP, configurez plutôt un transfert depuis celle-ci.</p></details>
-<details><summary>Les destinataires verront-ils « via resend.com » ?</summary><p>Non, si le domaine est vérifié avec DKIM chez le service (étape 1). Le mail est signé par votre domaine.</p></details>
-<details><summary>Puis-je simplement ajouter ma boîte de domaine dans l'app Gmail ?</summary><p>Oui, si vous avez une vraie boîte IMAP pour cette adresse : Google dit que les comptes non Google continuent de marcher dans l'app Gmail. Un domaine en simple transfert (Cloudflare Email Routing, ImprovMX) n'a pas de boîte à ajouter.</p></details>
-<details><summary>1 à 2 minutes de délai, c'est gênant ?</summary><p>Pour des réponses, rarement. Le script attend qu'un brouillon n'ait plus changé depuis environ 45 secondes, pour ne pas envoyer une réponse encore en cours d'écriture sur un autre appareil.</p></details>
-
-<!--related--><h2>Questions liées</h2>
-<ul>
-<li><a href="envoyer-en-tant-que-supprime/">Gmail supprime « Envoyer des e-mails en tant que » en janvier 2027 : que faire</a></li>
-<li><a href="alternative-envoyer-en-tant-que/">Les alternatives à « Envoyer en tant que » de Gmail après janvier 2027</a></li>
-<li><a href="gmail-adresse-personnalisee-domaine/">Envoyer avec votre propre domaine depuis Gmail gratuit, sans Workspace</a></li>
-<li><a href="cloudflare-email-routing-gmail/">Cloudflare Email Routing + Gmail : répondre avec votre domaine après janvier 2027</a></li>
-<li><a href="app-gmail-envoyer-en-tant-que/">Répondre avec votre domaine depuis l'app Gmail sur Android et iPhone</a></li>
-<li><a href="improvmx-envoyer-en-tant-que-gmail/">ImprovMX et « Envoyer en tant que » de Gmail après janvier 2027</a></li>
-<li><a href="alternative-gmailify-pop/">Gmailify et POP supprimés en janvier 2027 : par quoi les remplacer</a></li>
-</ul><!--/related-->
-
-<footer>Guide indépendant, sans lien avec Google, Resend, Brevo, Postmark, SMTP2GO ni les produits cités.
-Faits vérifiés le 12 déc. 2026 sur les pages liées ; prix et menus changent, vérifiez avant d'acheter. Gmail et Google Workspace sont des marques de Google LLC.<!--privacy--> <a href="confidentialite/">Confidentialité</a><!--/privacy--></footer>
+<p class="small">Faits tirés des pages d'aide de chaque hébergeur (vérifié le 17 déc. 2026).</p>
+<h2 id="after">Ensuite, dans Gmail</h2>
+<ol><li>Envoyez un e-mail de test à votre adresse depuis un autre compte et vérifiez qu'il arrive dans Gmail (regardez dans Spam les premiers jours ; s'il y est, cliquez « Non spam »).</li>
+<li>Quand cela marche, supprimez le compte POP dans Gmail : Paramètres (roue dentée) → Voir tous les paramètres → Comptes et importation → « Consulter d'autres comptes » → supprimer. Sinon chaque message arrive deux fois jusqu'en janvier. Les messages déjà relevés restent dans Gmail.</li>
+<li>Répondre avec votre adresse : rien à changer, « Envoyer des e-mails en tant que » reste (même onglet).</li></ol>
+<h2 id="no-forwarding">Si votre hébergeur ne sait pas transférer</h2>
+<ul><li>Ajoutez la boîte comme compte à part dans l'app Gmail (Android, iPhone) : elle reste une boîte séparée, mais vous lisez et répondez dans une seule app. Selon Google, les comptes non Google continuent d'y fonctionner.</li>
+<li>Pour les anciens messages, Gmail propose une importation ponctuelle (même page de Google) : elle copie une fois, sans synchronisation ensuite.</li>
+<li>Sur ordinateur, utilisez le webmail de l'hébergeur ou un logiciel de messagerie (Thunderbird, Mail d'Apple, Outlook).</li></ul>
+<footer>Guide gratuit et indépendant, sans lien avec Google ni les hébergeurs cités. Gmail est une marque de Google LLC. <a href="confidentialite/">Confidentialité</a></footer>
 </main></body></html>

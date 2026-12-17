@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forward Combell email to Gmail (before POP ends, Jan 2027)</title>
+<meta name="description" content="How to forward mail from Combell to your Gmail address, step by step, so it keeps arriving after Gmail ends POP fetching and Gmailify in January 2027.">
+<link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/transferer-mail-combell-vers-gmail/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/combell-mail-an-gmail-weiterleiten/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/forward-combell-email-to-gmail/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body><main>
+<div class="box warn" id="update-2026-12-16"><b>Correction, 16 Dec 2026: "Send as" stays.</b> Until then this site said Gmail would end "Send mail as" for outside addresses in January 2027, and sold a script to replace it. Google reversed that (<a href="https://support.google.com/mail/answer/17101213?hl=en">Google's page</a>): "Send as" for non-Gmail addresses, custom domains included, keeps working. The script is no longer sold. What still ends in January 2027 is Gmailify and fetching mail from other accounts by POP: this guide is about that, and the fix is free.</div>
+<div class="lang"><b>EN</b> · <a href="../fr/transferer-mail-combell-vers-gmail/">FR</a> · <a href="../de/combell-mail-an-gmail-weiterleiten/">DE</a></div>
+<p class="small"><a href="../">← Guide home</a></p>
+<h1>Forward your Combell email to Gmail</h1>
+<p>For a Combell mailbox, turn on automatic forwarding in the Combell control panel.</p>
+<h2 id="steps">Steps</h2>
+<ol>
+<li><b>My products</b> → <b>E-mail hosting</b> → <b>Manage e-mail</b> for your domain.</li>
+<li><b>Mailboxes</b> → <b>Manage</b> next to the mailbox.</li>
+<li><b>Activate automatic forwarding</b>.</li>
+<li>Enter your Gmail address, tick <b>Copy to myself</b> if you want a copy → <b>Activate automatic forwarding</b>.</li>
+</ol>
+<p><b>Keep a copy at the host:</b> yes, "Copy to myself".</p>
+<h2 id="notes">Good to know</h2>
+<ul>
+<li>Exchange mailboxes at Combell can only forward to an address on the same domain: for Gmail, contact Combell support.</li>
+<li>Also possible from the webmail: Settings → Forwarder → Forward messages ("Send a copy to myself" box).</li>
+<li>Combell's article dates from March 2022: menu names may have moved a little.</li>
+</ul>
+<p class="small">Source: <a href="https://www.combell.com/en/help/kb/add-an-autoforward-to-your-mailbox-forward-mails-to-a-further-email-address/">www.combell.com</a> (checked 17 Dec 2026).</p>
+<h2 id="after">Then, in Gmail</h2>
+<ol><li>Send a test mail to your address from another account and check it lands in Gmail (look in Spam the first days; if it is there, mark it "Not spam").</li>
+<li>When it works, remove the POP account in Gmail: Settings (gear) → See all settings → Accounts and Import → "Check mail from other accounts" → delete. Otherwise you get each mail twice until January. Mail already fetched stays in Gmail.</li>
+<li>Replying as your address: nothing to change, "Send mail as" stays (same tab, "Send mail as").</li></ol>
+<p class="small">Other hosts: <a href="../forward-ovh-email-to-gmail/">OVHcloud</a> · <a href="../forward-gandi-email-to-gmail/">Gandi</a> · <a href="../forward-infomaniak-email-to-gmail/">Infomaniak</a> · <a href="../forward-one-com-email-to-gmail/">one.com</a> · <a href="../forward-ionos-email-to-gmail/">IONOS</a> · <a href="../forward-outlook-email-to-gmail/">Outlook.com / Hotmail</a> · <a href="../forward-yahoo-email-to-gmail/">Yahoo Mail</a></p>
+<footer>Free, independent guide, not affiliated with Google or the hosts named. Gmail is a trademark of Google LLC. <a href="../privacy/">Privacy</a></footer>
+</main></body></html>

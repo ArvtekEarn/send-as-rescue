@@ -3,156 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gmail &quot;Send mail as&quot; after January 2027: keep your domain, phone too</title>
-<meta name="description" content="Gmail ends &quot;Send mail as&quot; for outside addresses in January 2027, web and app. Options compared, and setup with a free sending service, phone included.">
+<title>Gmailify and POP end in January 2027: forward to Gmail instead</title>
+<meta name="description" content="Gmail ends Gmailify and POP fetching from other accounts in January 2027. Free fix: forward your mail into Gmail. Steps for OVHcloud, Gandi, IONOS, Outlook…">
 <link rel="canonical" href="https://arvtekearn.github.io/send-as-rescue/">
 <link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/send-as-rescue/">
 <link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/send-as-rescue/fr/">
 <link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/send-as-rescue/de/">
 <link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/send-as-rescue/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body><main>
-<div class="box warn" id="update-2026-12-16"><b>Update, 16 Dec 2026: Google changed its mind.</b> "Send as" for non-Gmail addresses, including custom domains with your own SMTP server, <b>stays</b> (<a href="https://support.google.com/mail/answer/17101213?hl=en">Google's page</a>). If you send from your domain in Gmail today, you don't need to change anything or buy anything. Only Gmailify and POP fetching on the web still end in January 2027: <a href="https://arvtekearn.github.io/send-as-rescue/gmailify-pop-alternative/">what to do about those</a> (free: forward the mail to Gmail). The rest of this page was written before the reversal.</div>
+<div class="box warn" id="update-2026-12-16"><b>Correction, 16 Dec 2026: "Send as" stays.</b> Until then this site said Gmail would end "Send mail as" for outside addresses in January 2027, and sold a script to replace it. Google reversed that (<a href="https://support.google.com/mail/answer/17101213?hl=en">Google's page</a>): "Send as" for non-Gmail addresses, custom domains included, keeps working. The script is no longer sold. What still ends in January 2027 is Gmailify and fetching mail from other accounts by POP: this guide is about that, and the fix is free.</div>
 <div class="lang"><b>EN</b> · <a href="fr/">FR</a> · <a href="de/">DE</a></div>
-<h1>Keep replying from <code>you@yourdomain</code> in the Gmail app after January 2027</h1>
-<p class="lead">Gmail is removing "Send mail as" for addresses it doesn't host. If your domain mail is forwarded to Gmail
-(Cloudflare Email Routing, ImprovMX, your registrar…) and you reply from Gmail, the reply side stops working, on your
-computer <em>and</em> on your phone. This page lists what still works, what each option costs, and how to set up a free
-sending service for your domain.</p>
-
-<div class="box"><b>Short version.</b> Receiving keeps working (forwarding is not affected). Replying as your domain
-needs either a mailbox that hosts your domain, a browser extension (computer only), or a script that sends your Gmail
-drafts through a sending service. Only moving your mailbox, and the script (it runs in your Google account, not on the device), can work from the Gmail phone app.</div>
-<p><!--cta--><a class="btn cta" href="https://arvtek.gumroad.com/l/sendas">Get the script (€19)</a><!--/cta--> <a href="#how">or see how it works first</a></p>
-
-<h2>What Google announced</h2>
-<p>From Google's help page (<a href="https://support.google.com/mail/answer/17101213">support.google.com/mail/answer/17101213</a>,
-read 12 Dec 2026):</p>
-<ul>
-<li>"Gmail will fully remove "Send as" for third-party accounts, Gmailify, and POP." Timing: January 2027 (no exact day given).</li>
-<li>"You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps."</li>
-<li>Google also warns about tools that "often require access to your email credentials or OAuth tokens". Keep that in
-mind for any option, including ours (see <a href="#safety">what the script can access</a>).</li>
+<h1>Gmailify and POP fetch end in January 2027: forward your mail into Gmail instead</h1>
+<p>Google's page (<a href="https://support.google.com/mail/answer/16604719?hl=en">support.google.com/mail/answer/16604719</a>) says two Gmail features are going away: <b>Gmailify</b> (Yahoo, Outlook/Hotmail and other accounts linked into Gmail) and <b>"Check mail from other accounts"</b>, which fetches mail by POP from another mailbox. New users lost them after the first quarter of 2026; existing users keep them until January 2027. "Send as" stays (<a href="https://support.google.com/mail/answer/17101213?hl=en">Google</a>). Google's own suggestion: set up automatic forwarding at your other provider.</p>
+<p><b>The free fix:</b> turn on forwarding at the other mailbox, so every new mail is sent on to your Gmail address. Nothing to install, nothing to pay at most hosts, and replying as your address keeps working.</p>
+<h2 id="hosts">Forwarding into Gmail, host by host</h2>
+<ul class="hosts">
+<li><a href="forward-ovh-email-to-gmail/">OVHcloud</a>: MX Plan redirection in the Control Panel (copy optional)</li>
+<li><a href="forward-gandi-email-to-gmail/">Gandi</a>: forwarding address in the domain's Email tab</li>
+<li><a href="forward-infomaniak-email-to-gmail/">Infomaniak</a>: redirection in the Manager or the Infomaniak Mail app (copy toggle)</li>
+<li><a href="forward-combell-email-to-gmail/">Combell</a>: automatic forwarding per mailbox in my.combell.com (not Exchange)</li>
+<li><a href="forward-one-com-email-to-gmail/">one.com</a>: Forwards in the Control Panel, confirmed from Gmail</li>
+<li><a href="forward-ionos-email-to-gmail/">IONOS</a>: Forwarding Address on the email address, active in minutes</li>
+<li><a href="forward-outlook-email-to-gmail/">Outlook.com / Hotmail</a>: Settings → Mail → Forwarding (copy optional)</li>
+<li><a href="forward-yahoo-email-to-gmail/">Yahoo Mail</a>: <b>paid only</b> (Yahoo Mail Plus); free accounts: use the Gmail app</li>
 </ul>
-
-<h2>Your options, compared</h2>
-<p>Prices as shown on each site on 12 Dec 2026. "Phone" means replying as your domain from the Gmail app on Android or iPhone.</p>
-<table>
-<tr><th>Option</th><th>Phone</th><th>Cost</th><th>The catch</th></tr>
-<tr><td><b>Google Workspace</b> (Business Starter)</td><td class="yes">yes</td><td>€6.80/user/month (promo €3.40 from 26 Dec 2026 to 26 Mar 2027), excl. VAT</td><td>A new Google account for your domain: you move your mail there, and pay per address-holder.</td></tr>
-<tr><td><b>Another mailbox host with IMAP</b> (Fastmail, Migadu, mxroute, Zoho paid plans…)</td><td class="yes">yes</td><td>paid, varies</td><td>You leave Gmail for that address, or add it as a separate account in the Gmail app (Google says that keeps working).</td></tr>
-<tr><td><a href="https://nkiro33.github.io/sendas-bridge/">SendAs Bridge</a></td><td class="no">no</td><td>free (1 address); Pro $19 once</td><td>Edge and Firefox on a computer. Good if you never reply from the phone.</td></tr>
-<tr><td><a href="https://mailbridge.app/">MailBridge</a></td><td class="no">no (desktop Chrome extension)</td><td>from $14/year</td><td>Hosted service that fetches mail from a mailbox you have elsewhere; sends through that mailbox's server. Passed Google's CASA Tier 2 review.</td></tr>
-<tr><td>Free open-source extensions (Gmail Alias Sender…)</td><td class="no">no</td><td>free</td><td>You build and install them yourself; computer only.</td></tr>
-<tr><td><b>A script in your own Google account</b> that sends your drafts through a sending service (this page)</td><td class="yes">yes</td><td><!--price--><a href="#get-the-script">€19 once</a><!--/price--> + a free sending tier</td><td>About 20 minutes to set up. A Google "unverified app" screen on first run (it's your own script). It checks every minute, so replies leave about 1 to 2 minutes after you file them.</td></tr>
-</table>
-
-<h2 id="how">How the script option works</h2>
-<ol>
-<li>You write a normal reply in Gmail, on the computer or in the phone app, and close it: Gmail keeps it as a draft.</li>
-<li>You file the conversation under the label <b>Send as domain</b>. On the phone: swipe the conversation (set one swipe to
-"Move to" once in Gmail's settings) or ⋮ → <i>Label</i>. Or type a line <code>#send</code> at the end of the draft.</li>
-<li>Usually within 1 to 2 minutes (it checks every minute), a small script in <em>your</em> Google account sends the draft from <code>you@yourdomain</code>
-through your sending service, puts a copy in the same Gmail conversation as Sent, and deletes the draft.</li>
-<li>Several addresses? It replies from the address the mail was written to, or use a sub-label like
-<b>Send as domain/shop@yourdomain.com</b>.</li>
-</ol>
-<!--status--><!--/status-->
-<p>Optional: a "Reply as your domain" panel inside an open message (Gmail add-on). Google's documentation says message-reading
-add-ons work in the Gmail mobile app; add-ons in the compose window are documented for desktop.</p>
-
-<h2 id="step1">Step 1: set up a free sending service for your domain</h2>
-<p>All four have a free tier that covers personal and small-business replies. You add a few DNS records once; your
-existing forwarding (your domain's MX records) stays as it is. Menu names below are those of December 2026; follow what
-your dashboard shows.</p>
-<table>
-<tr><th>Service</th><th>Free tier (12 Dec 2026)</th><th>Good to know</th></tr>
-<tr><td><a href="https://resend.com/pricing">Resend</a></td><td>3,000/month, 100/day, 3 domains</td><td>Simplest DNS (records on a <code>send.</code> subdomain).</td></tr>
-<tr><td><a href="https://www.brevo.com/pricing/">Brevo</a></td><td>300/day</td><td>Sending starts once Brevo approves the account. Its API drops standard reply headers, so a reply may open a new conversation at the recipient: prefer one of the other three.</td></tr>
-<tr><td><a href="https://postmarkapp.com/pricing">Postmark</a></td><td>100/month, no expiry</td><td>Best deliverability reputation; new accounts send only to their own domain until approved.</td></tr>
-<tr><td><a href="https://www.smtp2go.com/pricing/">SMTP2GO</a></td><td>1,000/month, 200/day</td><td>DNS is CNAME records only.</td></tr>
-</table>
-
-<details open><summary>Resend</summary>
-<ol>
-<li>Create an account at resend.com.</li>
-<li><i>Domains → Add domain</i>, type your domain. Resend shows DNS records: a DKIM <code>TXT</code> at <code>resend._domainkey</code>, and an <code>MX</code> + SPF <code>TXT</code> on <code>send</code> (a subdomain, so your own MX and SPF are not touched).</li>
-<li>Add them at your DNS host (Cloudflare: <i>DNS → Records → Add record</i>; set them to "DNS only", grey cloud). Back in Resend, click <i>Verify</i>.</li>
-<li><i>API Keys → Create API key</i>, permission <b>Sending access</b>, restricted to your domain. Copy it once, it is shown only once.</li>
-</ol></details>
-
-<details><summary>Brevo</summary>
-<ol>
-<li>Create an account at brevo.com and complete the profile (needed for sending approval).</li>
-<li><i>Senders, Domains &amp; Dedicated IPs → Domains → Add a domain</i>. Brevo shows a <code>brevo-code</code> TXT, two DKIM <code>CNAME</code>s and a DMARC TXT. Add them; click <i>Authenticate</i>.</li>
-<li><i>Senders → Add a sender</i> with your address.</li>
-<li><i>SMTP &amp; API → API keys → Generate a new API key</i>.</li>
-</ol></details>
-
-<details><summary>Postmark</summary>
-<ol>
-<li>Create an account at postmarkapp.com; it creates a first "Server".</li>
-<li><i>Sender Signatures → Add Domain or Signature → Domain</i>. Add the DKIM <code>TXT</code> (selector like <code>20261212…pm._domainkey</code>) and the Return-Path <code>CNAME</code> (<code>pm-bounces</code> → <code>pm.mtasv.net</code>). Verify.</li>
-<li>Request account approval (Postmark reviews new accounts; until then you can only send to your own domain).</li>
-<li>Your server → <i>API Tokens</i> → copy the <b>Server API token</b>.</li>
-</ol></details>
-
-<details><summary>SMTP2GO</summary>
-<ol>
-<li>Create an account at smtp2go.com.</li>
-<li><i>Sending → Verified Senders → Sender Domains → Add sender domain</i>. Add the <code>CNAME</code> records it shows (return path, DKIM, tracking). Verify.</li>
-<li><i>Sending → API Keys → Add API key</i>; allow at least <b>Emails</b>.</li>
-</ol></details>
-
-<div class="box warn"><b>DNS tips.</b>
-<ul>
-<li>Only <b>one</b> SPF record per name. If a service asks you to put SPF on your root domain and you already have one
-(for example <code>v=spf1 include:_spf.mx.cloudflare.net ~all</code> from Cloudflare Email Routing), merge them into one:
-<code>v=spf1 include:_spf.mx.cloudflare.net include:THEIRS ~all</code>.</li>
-<li>Add a DMARC record if you have none: <code>TXT</code> at <code>_dmarc</code> with <code>v=DMARC1; p=none; rua=mailto:you@yourdomain</code>.</li>
-<li>Test: send yourself a mail through the service and, in Gmail, ⋮ → <i>Show original</i>: SPF, DKIM and DMARC should all say PASS.</li>
-</ul></div>
-
-<h2>Step 2: the script</h2>
-<div class="box">
-<p><b>Send-as Rescue</b> : the ready-made script with the label trigger, the <code>#send</code> fallback, the copy in the same conversation, a failure
-email if something goes wrong, and the optional "Reply as" panel. Tested on a real Gmail account in December 2026: a reply
-written in the Gmail app on iPhone, labelled, left through Resend and landed in the same conversation. Attachments, several
-addresses and catch-all are built in and covered by automated tests, not yet by a real-account test. You copy it into your own Google account; nothing is hosted by us.</p>
-<!--buy--><p><a class="btn cta" id="get-the-script" href="https://arvtek.gumroad.com/l/sendas">Get the script: €19 once</a></p>
-<p class="small">One payment, no subscription. You get the script, this guide as a checklist, and updates until Gmail changes again. 30-day refund if it does not work for you.</p>
-<!--/buy-->
-</div>
-
-<h2 id="safety">What the script can access, and how to remove it</h2>
-<ul>
-<li>It runs as an Apps Script project <b>owned by you</b>, inside your Google account. No server of ours; we never see your mail or your keys.</li>
-<li>It asks for full Gmail access (to read drafts, delete them once sent and save the Sent copy), permission to call your
-sending service, and to run every minute. Your sending service receives each outgoing message, as with any sending setup.</li>
-<li>On first run Google shows <i>"Google hasn't verified this app"</i>. That is normal for a personal script nobody has submitted
-for review: click <i>Advanced</i>, then <i>Go to [project name] (unsafe)</i>.</li>
-<li>To remove it: <a href="https://myaccount.google.com/linkedapps">myaccount.google.com/linkedapps</a> → the project →
-<i>See details</i> → <i>Remove access</i>; then delete the project at <a href="https://script.google.com">script.google.com</a>, and delete the API key at your sending service.</li>
-</ul>
-
-<h2>Questions</h2>
-<details><summary>Does incoming mail stop too?</summary><p>No. Forwarding to Gmail is not part of the change. POP fetching and Gmailify end, though: if you fetch from another mailbox with POP, set up forwarding there instead.</p></details>
-<details><summary>Will recipients see "via resend.com" or similar?</summary><p>Not when the domain is verified with DKIM at the service (Step 1). The mail is signed by your domain.</p></details>
-<details><summary>Can I just add my domain mailbox to the Gmail app?</summary><p>Yes, if you have a real mailbox with IMAP for that address: Google says non-Google accounts keep working in the Gmail app. Forwarding-only domains (Cloudflare Email Routing, ImprovMX) have no mailbox to add.</p></details>
-<details><summary>Is a 1–2 minute delay a problem?</summary><p>For replies, rarely. The script waits until a draft has not changed for about 45 seconds, so a reply you are still editing on another device is not sent half-written.</p></details>
-
-<!--related--><h2>Related questions</h2>
-<ul>
-<li><a href="gmail-send-mail-as-ending/">Gmail &quot;Send mail as&quot; ends in January 2027: what to do</a></li>
-<li><a href="gmail-send-as-alternative/">Alternatives to Gmail &quot;Send as&quot; after January 2027</a></li>
-<li><a href="gmail-send-as-custom-domain/">Send as your custom domain from free Gmail, without Workspace</a></li>
-<li><a href="cloudflare-email-routing-gmail-send-as/">Cloudflare Email Routing + Gmail: replying as your domain after January 2027</a></li>
-<li><a href="gmail-app-send-as/">Replying as your domain from the Gmail app on Android and iPhone</a></li>
-<li><a href="improvmx-send-as-gmail/">ImprovMX and Gmail &quot;Send as&quot; after January 2027</a></li>
-<li><a href="gmailify-pop-alternative/">Gmailify and POP end in January 2027: what to use instead</a></li>
-</ul><!--/related-->
-
-<footer>Independent guide, not affiliated with Google, Resend, Brevo, Postmark, SMTP2GO or the products named.
-Facts checked 12 Dec 2026 on the linked pages; prices and menus change, check before you buy. Gmail and Google Workspace are trademarks of Google LLC.<!--privacy--> <a href="privacy/">Privacy</a><!--/privacy--></footer>
+<p class="small">Facts from each host's own help pages (checked 17 Dec 2026).</p>
+<h2 id="after">Then, in Gmail</h2>
+<ol><li>Send a test mail to your address from another account and check it lands in Gmail (look in Spam the first days; if it is there, mark it "Not spam").</li>
+<li>When it works, remove the POP account in Gmail: Settings (gear) → See all settings → Accounts and Import → "Check mail from other accounts" → delete. Otherwise you get each mail twice until January. Mail already fetched stays in Gmail.</li>
+<li>Replying as your address: nothing to change, "Send mail as" stays (same tab, "Send mail as").</li></ol>
+<h2 id="no-forwarding">If your host can't forward</h2>
+<ul><li>Add the mailbox as its own account in the Gmail app (Android, iPhone): it stays a separate inbox, but you read and reply in one app. Google says non-Google accounts keep working there.</li>
+<li>For old mail, Gmail offers a one-time import (same Google page): it copies once and does not keep syncing.</li>
+<li>On a computer, use the host's webmail or a mail program (Thunderbird, Apple Mail, Outlook).</li></ul>
+<footer>Free, independent guide, not affiliated with Google or the hosts named. Gmail is a trademark of Google LLC. <a href="privacy/">Privacy</a></footer>
 </main></body></html>
